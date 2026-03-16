@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Mapa Conceptual Diseños Mixtos</title>
+
+<style>
+
+body{
+font-family: Arial, Helvetica, sans-serif;
+background:#eef2f7;
+margin:0;
+padding:20px;
+text-align:center;
+}
+
+h1{
+color:#2c3e50;
+margin-bottom:40px;
+}
+
+.map{
+display:flex;
+flex-direction:column;
+align-items:center;
+gap:25px;
+}
+
+.row{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.node{
+background:white;
+padding:15px;
+width:260px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.15);
+cursor:pointer;
+transition:0.3s;
+border-top:6px solid #3498db;
+}
+
+.node:hover{
+transform:scale(1.05);
+}
+
+.central{
+background:#2c3e50;
+color:white;
+border:none;
+width:320px;
+}
+
+.definition{
+font-size:14px;
+margin-top:10px;
+display:none;
+text-align:left;
+}
+
+.connector{
+font-weight:bold;
+color:#555;
+margin:5px;
+}
+
+.small{
+width:220px;
+}
+
+footer{
+margin-top:40px;
+color:#555;
+font-size:14px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Mapa Conceptual – Diseños Mixtos de Investigación</h1>
+
+<div class="map">
+
+<div class="node central">
+<h2>Métodos Mixtos</h2>
+<p>Integración de enfoques cuantitativo y cualitativo en un mismo estudio.</p>
+</div>
+
+<div class="connector">se clasifican en</div>
+
+<div class="row">
+
+<div class="node" onclick="toggle('d1')">
+<h3>Estatus Equivalente</h3>
+<div id="d1" class="definition">
+Ambos enfoques poseen el mismo peso metodológico dentro de la investigación.
+<br><br>
+Se recolectan datos cualitativos y cuantitativos de forma paralela o simultánea.
+</div>
+</div>
+
+<div class="node" onclick="toggle('d2')">
+<h3>Diseño Dominante</h3>
+<div id="d2" class="definition">
+Uno de los enfoques tiene mayor prioridad metodológica.
+<br><br>
+El segundo enfoque cumple un rol complementario para ampliar la interpretación.
+</div>
+</div>
+
+<div class="node" onclick="toggle('d3')">
+<h3>Diseño Multinivel</h3>
+<div id="d3" class="definition">
+Integra métodos en distintos niveles de análisis o etapas de investigación.
+<br><br>
+Se utiliza para estudiar fenómenos complejos en diferentes contextos.
+</div>
+</div>
+
+</div>
+
+<div class="connector">cada diseño incluye</div>
+
+<div class="row">
+
+<div class="node small" onclick="toggle('c1')">
+<h3>Recolección de datos</h3>
+<div id="c1" class="definition">
+Aplicación de técnicas como encuestas, entrevistas, observación y análisis documental.
+</div>
+</div>
+
+<div class="node small" onclick="toggle('c2')">
+<h3>Integración de resultados</h3>
+<div id="c2" class="definition">
+Los resultados cuantitativos y cualitativos se comparan, combinan o explican mutuamente.
+</div>
+</div>
+
+<div class="node small" onclick="toggle('c3')">
+<h3>Análisis metodológico</h3>
+<div id="c3" class="definition">
+Uso de estadística para datos cuantitativos y análisis interpretativo para datos cualitativos.
+</div>
+</div>
+
+</div>
+
+<div class="connector">con el propósito de</div>
+
+<div class="row">
+
+<div class="node small" onclick="toggle('p1')">
+<h3>Comprender fenómenos complejos</h3>
+<div id="p1" class="definition">
+La combinación de métodos permite observar un fenómeno desde múltiples perspectivas.
+</div>
+</div>
+
+<div class="node small" onclick="toggle('p2')">
+<h3>Triangulación de datos</h3>
+<div id="p2" class="definition">
+Comparar resultados obtenidos mediante distintos métodos para mejorar la validez.
+</div>
+</div>
+
+<div class="node small" onclick="toggle('p3')">
+<h3>Generar conclusiones sólidas</h3>
+<div id="p3" class="definition">
+La integración metodológica fortalece la explicación de los resultados investigativos.
+</div>
+</div>
+
+</div>
+
+<div class="connector">aplicados en</div>
+
+<div class="row">
+
+<div class="node small" onclick="toggle('a1')">
+<h3>Investigación educativa</h3>
+<div id="a1" class="definition">
+Permite analizar procesos de aprendizaje desde perspectivas cuantitativas y cualitativas.
+</div>
+</div>
+
+<div class="node small" onclick="toggle('a2')">
+<h3>Ciencias sociales</h3>
+<div id="a2" class="definition">
+Estudia fenómenos sociales complejos integrando datos estadísticos y narrativos.
+</div>
+</div>
+
+<div class="node small" onclick="toggle('a3')">
+<h3>Evaluación de programas</h3>
+<div id="a3" class="definition">
+Permite evaluar impactos combinando mediciones y percepciones de los participantes.
+</div>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+Haz clic sobre cada nodo para ver definiciones y explicaciones.
+</footer>
+
+<script>
+
+function toggle(id){
+
+let element=document.getElementById(id);
+
+if(element.style.display==="block"){
+element.style.display="none";
+}else{
+element.style.display="block";
+}
+
+}
+
+</script>
+
+</body>
+</html>
